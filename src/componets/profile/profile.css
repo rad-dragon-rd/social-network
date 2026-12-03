@@ -1,0 +1,101 @@
+/* .profile{
+
+} */
+.profile-data{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+.profile-data-left{
+    width: 40%;
+
+}
+.profile-data-left img{
+    width: 100%;
+    border-radius: 15px;
+}
+h1{
+    text-align: center;
+    margin-top: 30px;
+}
+.profile-data-right{
+    width: 60%;
+    padding-left: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.profile-data-right p{
+    font-size: 22px;
+    margin: 15px 0;
+}
+.profile-data-right span{
+    font-weight: 700;
+}
+
+
+
+.enter-post{
+    display: flex;
+    padding: 50px;
+    width: 100%;
+    align-items: center;
+}
+.enter-post-img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 20px;
+    object-fit: cover;
+}
+.enter-post-content{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 80%;
+}
+.enter-post-input{
+    font-size: 20px;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid black;
+    padding: 12px;
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 15px;
+}
+.enter-post-button{
+    font-size: 20px;
+    padding: 10px 40px;
+    border-radius: 20px;
+    color: white;
+    background: black;
+}
+
+
+
+
+.post-comment{
+    display: flex;
+    padding: 50px;
+    width: 100%;
+    align-items: center;
+}
+.post-comment-img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 20px;
+    object-fit: cover;
+}
+.post-comment-contents{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 80%;
+}
+.post-comment-name{
+    font-size: 20px;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,32 @@
+.friends{
+    display: flex;
+    flex-wrap: wrap;
+}
+.friends-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    text-decoration: none;
+    color: black;
+    width: 180px;
+    padding: 20px 0;
+}
+.friends-card:hover{
+    background: rgb(218, 218, 218);
+    border-radius: 20px;
+}
+.friends-img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.friends-name{
+    width: fit-content;
+    margin: 10px 0;
+}
+.friends-online{
+    width: fit-content;
+    
+}
