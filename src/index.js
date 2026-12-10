@@ -15,9 +15,7 @@ export function reRenderSite(data){
         <React.StrictMode>
         <BrowserRouter>
             <App data = {data} 
-            addDataPost = {store.addDataPost.bind(store)} 
-            onPostChange = {store.onPostChange.bind(store)} 
-            onHeaderChange = {store.onHeaderChange.bind(store)} />
+            dispatch = {store.dispatch.bind(store)}/>
         </BrowserRouter>
         </React.StrictMode>
     );

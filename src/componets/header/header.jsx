@@ -7,12 +7,12 @@ let postText = React.createRef()
 
 function Header(props) {
   function onHeaderChange(){
-    props.onHeaderChange(postText.current.value)
+    props.dispatch({type: "ON-HEADER-CHANGE", text: postText.current.value})
 }
   return (
     <header className='header'>
       <div className='header-container'>
-        <a href="#" className='header-link'><img src={logo} alt="" /></a>
+        <a href="#main-div" className='header-link'><img src={logo} alt="" /></a>
         <div className='header-center'>
           <input onChange={onHeaderChange} ref={postText} type="text" placeholder='Поиск' className='header-input' />
           <div className='header-search'>

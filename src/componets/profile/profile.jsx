@@ -10,8 +10,7 @@ function Profile(props) {
       />
       <Posts 
        postsItems={props.postsItems}
-       addDataPost={props.addDataPost}
-       onPostChange={props.onPostChange}
+       dispatch={props.dispatch}
        />
     </div>
   );

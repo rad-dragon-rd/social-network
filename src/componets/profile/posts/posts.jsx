@@ -9,11 +9,11 @@ console.log(postText)
 
 function Posts(props) {
     function addPost(){
-        props.addDataPost(postText.current.value)
+        props.dispatch({type: "ADD-POST", text: postText.current.value})
         // console.log(postText.current.value)
     }
     function onPostChange(){
-        props.onPostChange(postText.current.value)
+        props.dispatch({type: "ON-POST-CHANGE", text: postText.current.value})
     }
     return (
         <div className='posts'>

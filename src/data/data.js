@@ -43,34 +43,42 @@ let store = {
             { name: "Скот Ленг", id: 4, photo: "../../../../img/Human.jpg", online: "3 минуты назад" },
         ],
 
+        popularsData: [
+            { title: "первый тизер и постеры", photo: "../../../../img/MilesMorales.webp", text: "«Меня зовут Майлз Моралес» — первый тизер и постеры анимационного фильма «Человек-паук: За пределами вселенной»", auther: "bewareofgod", date: "5 дек", likes: "45" },
+            { title: "Marvel's Wolverine получила крупный апдейт", photo: "../../../../img/Marvel'sWolverine.webp", text: "Marvel's Wolverine получила крупный апдейт — с режимом пермасмерти, рядом испытаний и улучшенной «боёвкой» Также появились возможность избавиться от иконок взаимодействия с окружением и отключить отображение повреждений на костюме Логана.", auther: "bewareofgod", date: "4 дек", likes: "32" },
+            { title: "трейлер Marvel's Iron Man", photo: "../../../../img/Marvel'sIronMan.webp", text: "Шрайер: EA собиралась показать трейлер Marvel's Iron Man на The Game Awards 2026 — планы изменили после утечки Впрочем, компания готовит ещё один крупный анонс для церемонии.", auther: "DMa", date: "4 дек", likes: "125" },
+            { title: "первый тизер и постеры", photo: "../../../../img/MilesMorales.webp", text: "«Меня зовут Майлз Моралес» — первый тизер и постеры анимационного фильма «Человек-паук: За пределами вселенной»", auther: "bewareofgod", date: "5 дек", likes: "45" },
+        ],
+
         inputPostText: "",
         inputHeadText: "",
 
     },
 
-    addDataPost(postText) {
-        let newPost = {
-            name: "Тони Старк",
-            photo: "../../../../img/tony.jpg",
-            text: postText,
-            id: this.data.postsItems.length + 1,
-            likes: 0,
+
+    dispatch(action) {
+        if (action.type === "ON-HEADER-CHANGE") {
+            this.data.inputHeadText = action.text
+            this.reRenderSite(this.data)
+            console.log(this.data)
         }
-        this.data.postsItems.unshift(newPost)
-        this.reRenderSite(this.data)
-        console.log(this.data.postsItems)
-    },
-
-    onPostChange(inputText) {
-        this.data.inputPostText = inputText
-        this.reRenderSite(this.data)
-        console.log(this.data)
-    },
-
-    onHeaderChange(inputText) {
-        this.data.inputHeadText = inputText
-        this.reRenderSite(this.data)
-        console.log(this.data)
+        else if (action.type === "ON-POST-CHANGE") {
+            this.data.inputPostText = action.text
+            this.reRenderSite(this.data)
+            console.log(this.data)
+        }
+        else if (action.type === "ADD-POST") {
+            let newPost = {
+                name: "Тони Старк",
+                photo: "../../../../img/tony.jpg",
+                text: action.text,
+                id: this.data.postsItems.length + 1,
+                likes: 0,
+            }
+            this.data.postsItems.unshift(newPost)
+            this.reRenderSite(this.data)
+            console.log(this.data.postsItems)
+        }
     },
 
     Subscribe(observer) {
